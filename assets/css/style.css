@@ -1,0 +1,95 @@
+    .parent {
+        max-width: 70px !important;
+    }
+    .pp-bo {
+        margin-bottom: 88px !important;
+    }
+    .mp-bo {
+        margin-top: 120px !important;
+    }
+    .logos {
+        max-width: 380px !important;
+        margin-top: 157px !important;
+        background-color: #F6F6F6 !important;
+    }
+    .circle {
+        width: 16px !important;
+        height: 16px !important;
+        border: 3px solid aqua !important;
+
+    }
+    .circle:hover {
+        background-color: aqua;
+    }
+    .m-bootom {
+        margin-bottom: -40px !important;
+    }
+    .box {
+        max-width: 370px !important;
+        margin: 0 auto;
+        background-color: #DEDCDB80 !important;
+        border-radius: 50px !important;
+    }
+    .box p {
+        max-width: 280px !important;
+    }
+    .bg-g {
+        background-color: #F6F6F6 !important;
+    }
+    .arrow {
+        transform: rotate(90deg);
+    }
+    @media screen and (min-width:992px) {
+        .mynavbar {
+            padding-left: 188px !important;
+            padding-right: 176px !important;
+        }
+        .hero {
+            padding-top: 97px !important;
+        }
+        .discussing {
+            max-width: 540px !important;
+        }
+        .tool {
+            max-width: 525px !important;
+        }
+
+        .pic {
+            max-width: 450px !important;
+        }
+        .logos {
+            background-color: #F6F6F6 !important;
+            max-width: 915px !important;
+            margin-top: 157px !important;
+            margin-left: 262px !important;
+            margin-right: 262px !important;
+        }
+        .discussing2 {
+            max-width: 435px !important;
+        }
+        .tool2 {
+            max-width: 392px !important;
+        }
+        .m-bootom {
+            margin-bottom: -40px;
+        }
+        .box {
+            max-width: 340px !important;
+            padding-top: 32px !important;
+            padding-bottom: 32px !important;
+            background-color: #DEDCDB80 !important;
+            border-radius: 50px !important;
+        }
+        .p-top {
+            padding-top: 176px !important;
+        }
+        .slide h1 {
+            max-width: 435px !important;
+        }
+        .box p {
+            max-width: 280px;
+        }
+        .arrow {
+            transform: rotate(360deg);
+        }
+    }
